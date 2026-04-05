@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tạo form tìm kiếm và lọc sản phẩm</title>
+</head>
+<body>
+    <table cellpadding="10">
+        <thead>
+            <th style="padding-bottom: 0pt; text-align: left;">
+                <h2>Tìm Kiếm Sản Phẩm</h2>
+            </th>
+        </thead>
+        <tbody>
+            <form action="">
+                <tr>
+                    <td><label for="search">Từ khóa tìm kiếm:</label>
+                        <br>
+                        <input type="search" name="search" id="search">
+                    </td>
+                </tr>
+
+                <tr>
+                    <td><label for="type">Loại sản phẩm:</label>
+                        <br>
+                        <select name="type" id="type">Loại sản phẩm:
+                            <option value="electronics">Điện tử</option>
+                            <option value="furniture">Nội thất</option>
+                            <option value="kitchen">Nhà bếp</option>
+                            <option value="dining">Phòng ăn</option>
+                            <option value="bedding">Phòng ngủ</option>
+                            <option value="bath">Phòng tắm</option>
+                        </select>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td><button>Tìm kiếm</button></td>
+                </tr>
+            </form>
+        </tbody>
+    </table>
+</body>
+</html>
